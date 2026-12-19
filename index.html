@@ -5,31 +5,123 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jazmín Calderón · Perfil de desarrollo</title>
   <meta name="description" content="Perfil personal de desarrollo de Jazmín Calderón, psicóloga y creadora de tecnología en Mérida, Yucatán (IO PSY).">
+  <link rel="icon" href="img/monograma.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Jazmín Calderón</h1>
-    <p>Psicóloga y creadora de tecnología · Mérida, Yucatán · IO PSY</p>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__barra">
+      <a class="marca" href="#inicio" aria-label="Jazmín Calderón, inicio">
+        <span class="marca__monograma" aria-hidden="true">JC</span>
+        <span>Jazmín Calderón</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav__lista">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#meta">Mi meta</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#github">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section>
-      <h2>Mi meta</h2>
-      <p>Aprender desarrollo web desde la base y construir herramientas digitales útiles, accesibles y respetuosas con la privacidad de las personas, uniendo la mirada de la psicología con la tecnología.</p>
+  <main id="contenido" tabindex="-1">
+    <section id="inicio" class="portada" aria-labelledby="titulo-portada">
+      <div class="contenedor portada__grid">
+        <div class="portada__texto">
+          <p class="etiqueta">Perfil personal de desarrollo</p>
+          <h1 id="titulo-portada">Jazmín Calderón</h1>
+          <p class="portada__rol">Psicóloga y creadora de tecnología en Mérida, Yucatán · <strong>IO PSY</strong></p>
+          <p class="portada__intro">Aprendo desarrollo web construyendo proyectos reales, paso a paso, con atención a las personas que van a usar lo que hago.</p>
+          <p class="portada__acciones">
+            <a class="boton boton--primario" href="https://github.com/iopsyc">Ver mi perfil de GitHub</a>
+            <a class="boton boton--secundario" href="#proyectos">Ver proyectos</a>
+          </p>
+        </div>
+        <figure class="portada__figura">
+          <img src="img/monograma.svg" width="320" height="320" alt="Ilustración de un monograma con las letras JC sobre un círculo color terracota y líneas que evocan un tejido">
+        </figure>
+      </div>
     </section>
 
-    <section>
-      <h2>Proyectos</h2>
-      <ul>
-        <li>Perfil personal de desarrollo (este sitio).</li>
-        <li>Landing de un servicio público responsiva.</li>
-        <li>Calculadora de presupuesto familiar.</li>
-      </ul>
+    <section id="sobre-mi" class="seccion" aria-labelledby="titulo-sobre-mi">
+      <div class="contenedor">
+        <h2 id="titulo-sobre-mi">Sobre mí</h2>
+        <div class="tarjetas tarjetas--tres">
+          <article class="tarjeta">
+            <h3>Psicología</h3>
+            <p>Mi formación como psicóloga me enseña a escuchar, observar y diseñar pensando en cómo las personas entienden y sienten una herramienta.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Tecnología</h3>
+            <p>En IO PSY creo experiencias digitales y aprendo desarrollo web: HTML semántico, CSS, JavaScript y buenas prácticas de Git.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Comunidad</h3>
+            <p>Me interesa acercar la tecnología a negocios y comunidades locales con demostraciones claras, explicando lo que hace y lo que no hace cada herramienta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="meta" class="seccion seccion--alterna" aria-labelledby="titulo-meta">
+      <div class="contenedor meta__grid">
+        <div>
+          <h2 id="titulo-meta">Mi meta</h2>
+          <p>Construir herramientas digitales útiles, accesibles y respetuosas con la privacidad, uniendo la mirada de la psicología con la tecnología. Quiero dominar la base de la web para publicar proyectos propios y mostrarlos a personas reales.</p>
+        </div>
+        <ol class="pasos">
+          <li><strong>Fundamentos:</strong> terminal, Git, HTML semántico y CSS responsivo.</li>
+          <li><strong>Interactividad:</strong> JavaScript, formularios, datos públicos y pruebas.</li>
+          <li><strong>Producto:</strong> publicar un proyecto propio y presentarlo con claridad.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="proyectos" class="seccion" aria-labelledby="titulo-proyectos">
+      <div class="contenedor">
+        <h2 id="titulo-proyectos">Proyectos</h2>
+        <p class="seccion__intro">Una selección pequeña de proyectos de aprendizaje de la Academia Iquiti.</p>
+        <div class="tarjetas tarjetas--tres">
+          <article class="tarjeta tarjeta--proyecto">
+            <p class="tarjeta__semana">Semana 1</p>
+            <h3>Perfil personal de desarrollo</h3>
+            <p>Este sitio: una página semántica y responsiva que presenta mi meta, mis proyectos y mi perfil de GitHub.</p>
+            <p class="tarjeta__tec">HTML · CSS</p>
+          </article>
+          <article class="tarjeta tarjeta--proyecto">
+            <p class="tarjeta__semana">Semana 2</p>
+            <h3>Landing de un servicio público</h3>
+            <p>Página responsiva para un servicio comunitario ficticio, con una acción principal operable solo con teclado.</p>
+            <p class="tarjeta__tec">HTML · CSS · Accesibilidad</p>
+          </article>
+          <article class="tarjeta tarjeta--proyecto">
+            <p class="tarjeta__semana">Semana 3</p>
+            <h3>Calculadora de presupuesto familiar</h3>
+            <p>Calculadora en el navegador que valida ingresos y gastos y explica el balance, sin guardar datos.</p>
+            <p class="tarjeta__tec">JavaScript</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="github" class="seccion llamada" aria-labelledby="titulo-github">
+      <div class="contenedor llamada__caja">
+        <h2 id="titulo-github">Encuéntrame en GitHub</h2>
+        <p>Ahí publico el código de mis proyectos de aprendizaje y su historial de cambios.</p>
+        <p><a class="boton boton--claro" href="https://github.com/iopsyc">Ir a github.com/iopsyc</a></p>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p><a href="https://github.com/iopsyc">Mi perfil de GitHub</a></p>
+  <footer class="pie">
+    <div class="contenedor pie__grid">
+      <p>© 2026 Jazmín Calderón · IO PSY · Mérida, Yucatán</p>
+      <p><a href="https://github.com/iopsyc">Perfil de GitHub</a> · <a href="#contenido">Volver arriba</a></p>
+    </div>
   </footer>
 </body>
 </html>
