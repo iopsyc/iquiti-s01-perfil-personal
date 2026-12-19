@@ -236,6 +236,8 @@ a {
 .boton--claro:hover { background: var(--fondo-alterno); }
 
 /* Secciones */
+section { scroll-margin-top: 1rem; }
+
 .seccion {
   padding-block: clamp(2.5rem, 6vw, 4.5rem);
 }
@@ -355,4 +357,21 @@ a {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .saltar { transition: none; }
+}
+
+/* Navegación en pantallas angostas: enlaces con área táctil cómoda */
+@media (max-width: 719px) {
+  .nav__lista a { padding: 0.5rem 0.25rem; }
+}
+
+/* Modo de alto contraste del sistema */
+@media (forced-colors: active) {
+  .boton, .tarjeta, .llamada__caja { border: 2px solid CanvasText; }
+  :focus-visible { outline: 3px solid Highlight; }
+}
+
+/* Impresión */
+@media print {
+  .saltar, .nav__lista { display: none; }
+  body { background: #fff; }
 }
